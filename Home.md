@@ -9,6 +9,7 @@ Proyecto 2
 Profesor: Isaac Ramírez Herrera
 
 Estudiantes:
+
 Aldo Cambronero Ureña – 2018099813
 
 Shakime Richards Sparks – 2018170667
