@@ -3,7 +3,7 @@ _Yo como usuario quiero poder crear un esquema de tamaño ilimitado para poder a
 ## **2. Delete Diagrams.**
 _Yo como usuario quiero poder eliminar mis esquemas para cuando ya no los necesite._
 ## **3. Do Types.**
-_Yo como usuario quiero tener los tipos básicos que tiene java para poder escoger y establecer mis datos de estos tipos._
+_Yo como usuario quiero tener los tipos básicos que tiene java para poder escoger y establecer mis datos conforme al tipo más adecuado._
 ## **4. Do Joins.**
 _Yo como usuario quiero tener un nuevo tipo llamado join para poder vincular mis esquemas mediante columnas._
 ## **5. Add-Delete Información.**
