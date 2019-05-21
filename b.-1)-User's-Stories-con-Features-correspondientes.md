@@ -7,7 +7,7 @@ _Yo como usuario quiero tener los tipos básicos que tiene java para poder escog
 ## **4. Do Joins.**
 _Yo como usuario quiero tener un nuevo tipo llamado join para poder vincular mis esquemas mediante columnas._
 ## **5. Add-Delete Información.**
-_Yo como usuario dor quiero poder añadir y eliminar información a  mis esquemas, para tener un seguimiento de la información que estos contienen._
+_Yo como usuario quiero añadir y eliminar información a  mis esquemas, para tener un seguimiento de la información que estos contienen._
 ## **6. Crear Indice.**
 _Yo como usuario quiero crear índices de referencia en los que pueda escoger el tipo de estructura de dato utilizado para tener una mayor eficiencia al encontrar mi información._
 ## **7. Search Simple-Indexada.**
