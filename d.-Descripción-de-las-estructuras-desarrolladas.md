@@ -6,3 +6,4 @@ _**Árbol Binario:**_ Es una estructura de datos, en que cada nodo tendrá únic
 ![](https://www.cdn.geeksforgeeks.org/wp-content/uploads/binary-tree-to-DLL.png)                                     
 En el presente proyecto esta estructura de datos fue empleada, como una opción de almacenamiento para los índices de los esquemas que crea el usuario.                               
                                           
+_**Árbol AA:**_ Es una estructura de datos del tipo árbol binario de búsqueda autobalance empleado para almacenar y recuperar información almacenada de manera eficiente. Los árboles AA son una variación del árbol rojo-negro, que a su vez es una mejora del árbol binario de búsqueda. A diferencia de los árboles rojo-negro, los nodos rojos en un árbol AA sólo pueden añadirse como un hijo derecho. En otras palabras, ningún nodo rojo puede ser un hijo izquierdo
