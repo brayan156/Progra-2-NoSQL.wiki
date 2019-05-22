@@ -21,7 +21,7 @@ _**Árboles B:**_ Es una estructura de datos variante del árbol binario de bús
 ![](http://4.bp.blogspot.com/-BIiBNQqMY5Q/VFjqweZFW5I/AAAAAAAAAD4/5TMw4X4KBmM/s1600/B7.jpg.jpg)
                                           
 _**Árbol B+:**_  Es una estructura de datos variante del árbol b, donde aquí toda la información queda almacenada en una sola hoja, los nodos internos sólo contienen claves y punteros. Todas las hojas se encuentran en el mismo nivel, que corresponde al más bajo. Los nodos hoja se encuentran unidos entre sí como una lista enlazada para permitir principalmente recuperación en rango mediante búsqueda secuencial, donde este árbol permite un tiempo de búsqueda más eficiente en el mejor de los casos que sería:  log_((M/2))⁡n                  
-
+![](https://4.bp.blogspot.com/-t4w_MV80pRg/VuGtfEkHYjI/AAAAAAAACtk/v_Nhae-wWmQ/s1600/b%252B1.png)
                                                           
 _**Árbol AVL:**_ Es una estructura de datos variante del árbol binario de búsqueda, donde aquí están siempre equilibrados de tal modo que, para todos los nodos, la altura de la rama izquierda no difiere en más de una unidad de la altura de la rama derecha o viceversa. Para conseguir esta propiedad de equilibrio, la inserción y el borrado de los nodos se ha de realizar de una forma especial. Si al realizar una operación de inserción o borrado se rompe la condición de equilibrio, hay que realizar una serie de rotaciones de los nodos, donde existen 4 casos de giro Left Left, Right Right,Left Right y Right Right.                                           
 ![](https://www.ibiblio.org/pub/linux/docs/LuCaS/Tutoriales/doc-programacion-arboles-avl/htmls/tree13.png)     
