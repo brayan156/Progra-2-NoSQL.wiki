@@ -24,4 +24,4 @@ _**Árbol B+:**_  Es una estructura de datos variante del árbol b, donde aquí 
 ![](https://4.bp.blogspot.com/-t4w_MV80pRg/VuGtfEkHYjI/AAAAAAAACtk/v_Nhae-wWmQ/s1600/b%252B1.png)
                                                           
 _**Árbol AVL:**_ Es una estructura de datos variante del árbol binario de búsqueda, donde aquí están siempre equilibrados de tal modo que, para todos los nodos, la altura de la rama izquierda no difiere en más de una unidad de la altura de la rama derecha o viceversa. Para conseguir esta propiedad de equilibrio, la inserción y el borrado de los nodos se ha de realizar de una forma especial. Si al realizar una operación de inserción o borrado se rompe la condición de equilibrio, hay que realizar una serie de rotaciones de los nodos, donde existen 4 casos de giro Left Left, Right Right,Left Right y Right Right.                                           
-![](https://www.ibiblio.org/pub/linux/docs/LuCaS/Tutoriales/doc-programacion-arboles-avl/htmls/tree13.png)     
+![](https://upload.wikimedia.org/wikipedia/commons/3/36/Binary_tree_%28oriented_digraph%29.png)    
