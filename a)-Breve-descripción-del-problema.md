@@ -1,1 +1,3 @@
-xd
+En el presente proyecto programado se desea crear un motor de búsqueda de base de datos genérica estilo NoSQL, donde se evalúen las habilidades de tres estudiantes de la carrera de ingeniería en computadores, en que estos puedan desarrollar habilidades en el manejo de estructuras de almacenamiento de datos lineales y jerárquicos, así también como diseñar algoritmos de búsqueda, inserción y borrado de datos, sobre dichas estructuras previamente mencionadas. 
+                                            
+El objetivo de emplear estas estructuras es que cuando se trabajan con grandes conjuntos de datos, es importante lograr que estas estructuras de datos nos permitan realizar acceder de manera eficiente y rápida a los datos que se almacenan en ellas por esto se desean emplear los arboles binarios de balanceo AVL,R-B,AA, arboles B, arboles B+ y el clásico árbol binario de búsqueda.
