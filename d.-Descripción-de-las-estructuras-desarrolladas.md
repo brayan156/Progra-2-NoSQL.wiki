@@ -14,4 +14,5 @@ _**Árbol rojo-negro:**_ Es una estructura de datos del tipo árbol binario de b
 •	Todas las hojas (NULL) son negras.
 •	Todo nodo rojo debe tener dos nodos hijos negros.
 •	Cada camino desde un nodo dado a sus hojas descendientes contiene el mismo número de nodos negros.
-        
+                                                                  
+_**Árboles B:**_ Es una estructura de datos variante del árbol binario de búsqueda, donde La idea tras estos árboles es que los nodos internos deben tener un número variable de nodos hijo dentro de un rango predefinido. Cuando se inserta o se elimina un dato de la estructura, la cantidad de nodos hijo varía dentro de un nodo. Para que siga manteniéndose el número de nodos dentro del rango predefinido, los nodos internos se juntan o se parten. Dado que se permite un rango variable de nodos hijo, los árboles-B no necesitan re balancearse tan frecuentemente como los árboles binarios de búsqueda auto-balanceables. 
