@@ -1,1 +1,6 @@
-q
+## Inicialización de ventanas.
+La interfaz generaba problemas con la implementación de la comunicacion entre ventanas. La información enviada tanto a la ventana de creacion como de edición no era correcta en algunos casos, aveces mandaba null, o incluso nisiquiera se enviaba, el problema se solucionó cambiando la forma de inicialización de cada ventana a una automática.
+## Envio de Int a INTEGER.
+Otro problema fue el envio de datos de la interfaz hacia la lógica, ciertamente al crear una columna era necesario saber el tipo de variable que esta era, por eso la interfaz enviaba strings de entrada a la lógica para validar y crear, lo que sucede es que en el caso de los numeros enteros, la variable Integer estaba definida como Int dentro de la lógica por ende al enviar esta información no se leía como se esperaba. Fue un bug difícil de encontrar debido a que no señalaba un error en consola, sino que solo no se añadía la columna y en la interfaz los datos se veían corridos. 
+## No aparece imágen.
+Otro bug fue que no aparecían las imágenes cargadas en los ImageView del FXML, se resolvía refrescando eclipse, pero aveces este duraba bastante en notar el cambio por lo que era necesario abrir el FXML en código para actualizarlo manualmente.
